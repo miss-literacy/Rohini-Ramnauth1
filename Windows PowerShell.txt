@@ -1,0 +1,108 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\Rohini> # Create a new directory
+PS C:\Users\Rohini> mkdir sample_project
+
+
+    Directory: C:\Users\Rohini
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        10/15/2025   8:57 PM                sample_project
+
+
+PS C:\Users\Rohini>
+PS C:\Users\Rohini> # Move into the directory
+PS C:\Users\Rohini> cd sample_project
+PS C:\Users\Rohini\sample_project>
+PS C:\Users\Rohini\sample_project> # Create a new text file
+PS C:\Users\Rohini\sample_project> echo "This is a project file for OSF upload." > README.txt
+PS C:\Users\Rohini\sample_project>
+PS C:\Users\Rohini\sample_project> # List the contents of the directory
+PS C:\Users\Rohini\sample_project> ls -lh
+Get-ChildItem : A parameter cannot be found that matches parameter name 'lh'.
+At line:1 char:4
++ ls -lh
++    ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-ChildItem], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+
+PS C:\Users\Rohini\sample_project> # Optional: Export your token for this session
+PS C:\Users\Rohini\sample_project> export OSF_TOKEN=your_token_here
+export : The term 'export' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ export OSF_TOKEN=your_token_here
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (export:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Rohini\sample_project>
+PS C:\Users\Rohini\sample_project> # Upload the file
+PS C:\Users\Rohini\sample_project> osf upload README.txt abcde/
+osf : The term 'osf' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ osf upload README.txt abcde/
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (osf:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Rohini\sample_project> # 1. Create and set up sample project
+PS C:\Users\Rohini\sample_project> mkdir sample_project
+
+
+    Directory: C:\Users\Rohini\sample_project
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        10/15/2025   9:01 PM                sample_project
+
+
+PS C:\Users\Rohini\sample_project> cd sample_project
+PS C:\Users\Rohini\sample_project\sample_project> echo "This is a project file for OSF upload." > README.txt
+PS C:\Users\Rohini\sample_project\sample_project> ls -lh
+Get-ChildItem : A parameter cannot be found that matches parameter name 'lh'.
+At line:1 char:4
++ ls -lh
++    ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-ChildItem], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+
+PS C:\Users\Rohini\sample_project\sample_project>
+PS C:\Users\Rohini\sample_project\sample_project> # 2. Install OSF CLI
+PS C:\Users\Rohini\sample_project\sample_project> pip install osfclient
+pip : The term 'pip' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ pip install osfclient
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (pip:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Rohini\sample_project\sample_project>
+PS C:\Users\Rohini\sample_project\sample_project> # 3. Upload file (replace with your info)
+PS C:\Users\Rohini\sample_project\sample_project> export OSF_TOKEN=your_token_here
+export : The term 'export' is not recognized as the name of a cmdlet, function, script file, or operable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ export OSF_TOKEN=your_token_here
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (export:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Rohini\sample_project\sample_project> osf upload README.txt abcde/
+osf : The term 'osf' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ osf upload README.txt abcde/
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (osf:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\Rohini\sample_project\sample_project>
